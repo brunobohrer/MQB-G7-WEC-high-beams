@@ -161,3 +161,14 @@ The included `.gitignore` automatically excludes generated and temporary Altium 
 - `*.PrjPcbStructure`, `*.metadata`, `*.PcbDoc.htm`, `CompareHistory/`
 
 > **Note for Altium 365 users:** If this workspace is also synced with Altium 365, keep the Altium 365 remote as `origin` and push to GitHub via a dedicated `github` remote (`git push github master`) so Altium 365 cloud sync continues to work without conflict.
+
+---
+
+## License
+
+This project is licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (`CC BY-NC-SA 4.0`)** license — see [LICENSE](LICENSE) for details.
+
+- **Attribution required:** Any copy, build, or derivative must credit the author and link back to this repository.
+- **Non-commercial only:** Commercial use, manufacturing, or sale for profit is prohibited without explicit written permission.
+- **ShareAlike:** Any shared modifications must use the same `CC BY-NC-SA 4.0` license.
+- **No warranty:** Provided "as is" for personal/educational use; the author assumes no liability for vehicle damage or road-use compliance.
