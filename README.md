@@ -2,6 +2,8 @@
 
 > **Disclaimer:** This GitHub repository setup and documentation (`README.md`) were generated with AI assistance, **not** the hardware project itself. All schematics, PCB layout, and engineering design in Altium Designer are human-authored.
 
+> **⚠️ BOM Warning:** **Do not trust an auto-generated BOM from this project without manual verification.** Several components (especially capacitors and other passives) have had their `Value` or `Comment` fields edited directly on the schematic without replacing the underlying Altium library part/MPN or supplier link. Always verify actual component values, manufacturer part numbers (MPNs), and voltage ratings against the schematics before ordering or assembling.
+
 Altium Designer hardware project (`wec.PrjPcb`) for an **MQB Golf 7 (G7) WEC-style high-beam & lighting controller**. This board is an STM32-based automotive lighting power distribution and control module designed to manage four high-current lighting channels (**High Beam Left/Right** and **Low Beam Left/Right**) with smart high-side switching, relay control, current sensing, input eFuse protection, isolated CAN bus communication, and USB-C connectivity.
 
 ---
