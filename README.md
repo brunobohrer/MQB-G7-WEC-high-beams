@@ -6,6 +6,22 @@ Altium Designer hardware project (`wec.PrjPcb`) for an **MQB Golf 7 (G7) WEC-sty
 
 ---
 
+## PCB Gallery
+
+### 3D Renders
+
+| Top View | Bottom View |
+| :---: | :---: |
+| ![PCB 3D Render Top](docs/images/pcb_3d_top.jpg) | ![PCB 3D Render Bottom](docs/images/pcb_3d_bottom.jpg) |
+
+### 2D Copper Layers
+
+| Top Layer | Bottom Layer |
+| :---: | :---: |
+| ![PCB Top Layer](docs/images/pcb_top_layer.png) | ![PCB Bottom Layer](docs/images/pcb_bottom_layer.png) |
+
+---
+
 ## Project Structure
 
 | File | Role | Description |
