@@ -102,31 +102,33 @@ Altium Designer hardware project (`wec.PrjPcb`) for an **MQB Golf 7 (G7) WEC-sty
 
 | Group | Signal | MCU Pin | LQFP64 Pin # | Peripheral / AF | Notes |
 | :--- | :--- | :--- | :---: | :--- | :--- |
-| **Wake** | `wake` | `PC13` | 2 | `WKUP2` | ≤ 3.3 V input (or `PC5` Pin 25 for 5 V-tolerant `WKUP5`) |
-| **Outputs** | `in1` | `PC6` | 38 | `TIM3_CH1` (AF2) / GPIO | Contiguous 4-ch timer |
-| **Outputs** | `in2` | `PC7` | 39 | `TIM3_CH2` (AF2) / GPIO | |
-| **Outputs** | `in3` | `PC8` | 40 | `TIM3_CH3` (AF2) / GPIO | |
-| **Outputs** | `in4` | `PC9` | 41 | `TIM3_CH4` (AF2) / GPIO | |
+| **Wake** | `wake` | `PC13` | 2 | `WKUP2` | ≤ 3.3 V input (or `PC5` Pin 23 for 5 V-tolerant `WKUP5`) |
+| **Outputs** | `in4` | `PB14` | 36 | `TIM15_CH1` (AF1) / GPIO | Channel 4 input control |
+| **Outputs** | `in1` | `PB15` | 37 | `TIM15_CH2` (AF1) / GPIO | Channel 1 input control |
+| **Control** | `mode` | `PC6` | 38 | GPIO | Mode select |
+| **Control** | `den` | `PC7` | 39 | GPIO | Diagnostic enable (high-side switches) |
+| **Outputs** | `in2` | `PC8` | 40 | `TIM3_CH3` (AF2) / GPIO | Channel 2 input control |
+| **Outputs** | `in3` | `PC9` | 41 | `TIM3_CH4` (AF2) / GPIO | Channel 3 input control |
 | **CAN 1** | `cRX1` | `PB3` | 56 | `FDCAN3_RX` (AF11) | Use SWD-only debug to free `PB3`/`PB4` from JTAG |
 | **CAN 1** | `cTX1` | `PB4` | 57 | `FDCAN3_TX` (AF11) | Avoids `PB8-BOOT0` trap |
 | **CAN 2** | `cRX2` | `PB12` | 34 | `FDCAN2_RX` (AF9) | |
 | **CAN 2** | `cTX2` | `PB13` | 35 | `FDCAN2_TX` (AF9) | |
 | **USB FS** | `USB_DM` | `PA11` | 45 | `USB_DM` | Internal FS PHY |
 | **USB FS** | `USB_DP` | `PA12` | 46 | `USB_DP` | Internal FS PHY |
-| **I²C Mem** | `I2C_SCL` | `PB6` | 59 | `I2C1_SCL` (AF4) | External 4.7 kΩ pull-up to 3.3 V |
-| **I²C Mem** | `I2C_SDA` | `PB7` | 60 | `I2C1_SDA` (AF4) | External 4.7 kΩ pull-up to 3.3 V |
+| **I²C Mem** | `I2C_SCL` (`scl`) | `PB6` | 59 | `I2C1_SCL` (AF4) | External 4.7 kΩ pull-up to 3.3 V |
+| **I²C Mem** | `I2C_SDA` (`sda`) | `PB7` | 60 | `I2C1_SDA` (AF4) | External 4.7 kΩ pull-up to 3.3 V |
 
 ### Analog Inputs (ADC1 & ADC2)
 
 | Signal | MCU Pin | LQFP64 Pin # | ADC Channel |
 | :--- | :--- | :---: | :--- |
-| `12v in mon` | `PA0` | 14 | `ADC12_IN1` |
-| `HighBon` | `PA1` | 15 | `ADC12_IN2` |
-| `LowBon` | `PA2` | 16 | `ADC12_IN3` |
-| `isense1` | `PC0` | 8 | `ADC12_IN6` |
+| `12v in mon` | `PA0` | 12 | `ADC12_IN1` |
+| `HighBon` | `PA1` | 13 | `ADC12_IN2` |
+| `LowBon` | `PA2` | 14 | `ADC12_IN3` |
+| `isense1` | `PA6` | 20 | `ADC2_IN3` |
 | `isense2` | `PC1` | 9 | `ADC12_IN7` |
 | `isense3` | `PC2` | 10 | `ADC12_IN8` |
-| `isense4` | `PC3` | 11 | `ADC12_IN9` |
+| `isense4` | `PA7` | 21 | `ADC2_IN4` |
 
 ---
 
