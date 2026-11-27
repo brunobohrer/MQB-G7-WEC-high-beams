@@ -82,7 +82,7 @@ Altium Designer hardware project (`wec.PrjPcb`) for an **MQB Golf 7 (G7) WEC-sty
 
 ## STM32G474RBT3 (LQFP64) Pinout
 
-### Left Side — Digital Signals & Comms
+### Digital Signals & Comms
 
 | Group | Signal | MCU Pin | LQFP64 Pin # | Peripheral / AF | Notes |
 | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -100,7 +100,7 @@ Altium Designer hardware project (`wec.PrjPcb`) for an **MQB Golf 7 (G7) WEC-sty
 | **I²C Mem** | `I2C_SCL` | `PB6` | 59 | `I2C1_SCL` (AF4) | External 4.7 kΩ pull-up to 3.3 V |
 | **I²C Mem** | `I2C_SDA` | `PB7` | 60 | `I2C1_SDA` (AF4) | External 4.7 kΩ pull-up to 3.3 V |
 
-### Right Side — Analog Inputs (ADC1 & ADC2)
+### Analog Inputs (ADC1 & ADC2)
 
 | Signal | MCU Pin | LQFP64 Pin # | ADC Channel |
 | :--- | :--- | :---: | :--- |
